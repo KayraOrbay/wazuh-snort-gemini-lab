@@ -1,0 +1,10 @@
+{
+  "alert_id": "lab-event-001",
+  "event_source": "pfSense Snort",
+  "wazuh_rule_id": "100110",
+  "wazuh_level": 5,
+  "event_type": "Controlled lab ICMP ping test",
+  "decision": "record_test",
+  "model": "gemini-3.1-flash-lite",
+  "summary": "**Olay**\nKontrollü ICMP ping testi gerçekleştirilmiştir.\n\n**Bulgular**\nYapılan test paketi Snort tarafından algılanmıştır. İlgili uyarı, 100110 kural kimliği ile Wazuh üzerinde kayda geçmiştir."
+}
